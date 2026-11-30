@@ -11,16 +11,14 @@ Keep the published folder together. Set `EVIDENCEPACK_PYTHON` to a full Python e
 
 ## Check your setup
 
-In the desktop app, press **F1** and choose **Check setup**. This checks
-whether the configured Python is version 3.11 or later and the bundled
-engine file is present. If Python is missing, install it and reopen the
-app. Run `python --version` in PowerShell to see which version Windows
-finds. If you need to use a different interpreter, set its full path and run
-the app from the same PowerShell window.
+Press **F1** and choose **Check setup** to check the installed Python
+version and the bundled engine file. If the app needs a different
+interpreter, choose **Choose Python…** and select an installed Python
+3.11 or later executable. The app uses the choice immediately and
+remembers it for your next launch.
 
-```powershell
-$env:EVIDENCEPACK_PYTHON = 'C:\Path\To\python.exe'
-```
+**Use default Python** clears the saved choice. The app then uses
+`EVIDENCEPACK_PYTHON` if set, or the `python` command on PATH.
 
 [Python downloads for Windows](https://www.python.org/downloads/windows/)
 
