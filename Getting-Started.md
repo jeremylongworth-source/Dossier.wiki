@@ -11,4 +11,6 @@ Keep the published folder together. Set `EVIDENCEPACK_PYTHON` to a full Python e
 
 Dossier needs a separately supplied BagIt verifier script for Create, Verify, and Publish. Set `EVIDENCEPACK_BAGIT_SCRIPT` or select the script in the app. The CLI's directory creation and publication require Windows.
 
+In the desktop app, press **F1** and choose **Load example** to open the bundled sample files.
+
 Follow [create and publish a bag](Create-and-Publish) to try the bundled example. The [source README](https://github.com/jeremylongworth-source/Dossier#readme) lists tests that run without research archives.
