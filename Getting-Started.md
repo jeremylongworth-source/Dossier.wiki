@@ -1,5 +1,18 @@
 # Getting started
 
+## Run from a Windows ZIP
+
+If you received a Windows ZIP, choose **Extract All** and open the
+extracted app folder. Keep the files together. Follow `Start here.txt`
+and launch **EvidencePack.Desktop.exe** from that folder.
+
+You need Python 3.11 or later. The welcome file says whether the ZIP
+includes the .NET Desktop Runtime. If it needs a separate runtime, install
+the .NET 10 **Desktop Runtime** for your Windows architecture.
+[Microsoft .NET 10 downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+
+## Build from source
+
 Build the Windows desktop app from a checkout of [Dossier](https://github.com/jeremylongworth-source/Dossier). Use the .NET 10 SDK to build. The published app needs the .NET 10 Desktop Runtime and Python 3.11 or later.
 
 ```powershell
