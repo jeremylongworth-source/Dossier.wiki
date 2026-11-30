@@ -1,1 +1,12 @@
-Welcome to the Dossier wiki!
+# PMGate Dossier
+
+Create directory bags from local evidence, verify them against an expected SHA-256 pin, and publish verified copies for handoff.
+
+## Documentation
+
+- [Getting started](Getting-Started)
+- [Create and publish a bag](Create-and-Publish)
+- [Verification and pins](Verification-and-Pins)
+- [Command line](Command-Line)
+
+[Source repository and examples](https://github.com/jeremylongworth-source/Dossier) · [Report an issue](https://github.com/jeremylongworth-source/Dossier/issues)
