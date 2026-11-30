@@ -1,0 +1,22 @@
+# Keyboard and accessibility
+
+Use **Tab** and **Shift+Tab** to move between controls and **Space** to activate a focused button or checkbox. Use the arrow keys within a tab strip or list. If your build shows **Help (F1)**, use it to read the quick start in the app without opening a browser.
+
+## Keyboard shortcuts
+
+Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab apply when that tab is open.
+
+| Shortcut | Action |
+|---|---|
+| Alt+R | Open Review bag |
+| Alt+T | Open Create bag |
+| Alt+D | Choose the source directory in Review bag |
+| Alt+H | Focus the expected SHA-256 pin |
+| Alt+Y | Verify the selected bag |
+| Alt+P | Publish to a new folder |
+
+## Follow the result with a screen reader
+
+The status line reports BagIt, pin, profile, and checklist results separately. Focus **Dossier operation results** for the detailed output. During an operation, **Cancel operation** lets you stop and check the destination before retrying.
+
+[Back to the wiki home](Home)
