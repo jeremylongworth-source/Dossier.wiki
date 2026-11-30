@@ -20,7 +20,7 @@ dotnet publish desktop/EvidencePack.Desktop.csproj -c Release --self-contained f
 .\desktop\bin\Release\net10.0-windows\publish\EvidencePack.Desktop.exe
 ```
 
-Keep the published folder together. Set `EVIDENCEPACK_PYTHON` to a full Python executable path if Python is outside your PATH.
+Keep the published files together when you move the app to another folder.
 
 ## Check your setup
 
