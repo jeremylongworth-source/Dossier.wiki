@@ -8,6 +8,8 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 | Shortcut | Action |
 |---|---|
+| F1 | Open offline Help |
+| F6 | Focus the latest status message |
 | Alt+R | Open Review bag |
 | Alt+T | Open Create bag |
 | Alt+D | Choose the source directory in Review bag |
