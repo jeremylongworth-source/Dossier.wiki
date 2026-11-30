@@ -5,6 +5,7 @@ Create directory bags from local evidence, verify them against an expected SHA-2
 ## Documentation
 
 - [Getting started](Getting-Started)
+- [Common use cases](Common-Use-Cases)
 - [Create and publish a bag](Create-and-Publish)
 - [Verification and pins](Verification-and-Pins)
 - [Command line](Command-Line)
